@@ -25,10 +25,9 @@ You can add an event/or issue and watch it propagate to other clients
 * If you submit the same event for the same station,  it just adds to the confirms and doesn't allow people to upvote their own submissions (based on session from browser)
 
 
+### MongoDb - [/lib/report.js](../blob/master/lib/report.js)
 
-## MongoDb - [/lib/report.js](../blob/master/lib/report.js)
-
-Has a Collection of Reports 
+Has a collection of Reports 
 
 Example:
 ```JSON
